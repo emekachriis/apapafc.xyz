@@ -108,6 +108,15 @@
   captain: Chris
   subs: [Bobo, Diamond, Alakhumen, Praise, Ola, Great, David, Wale]
 
+- date: 2026-11-29
+  opponent: Redeemers FC
+  crest: images/opponents/redeemers-fc.jpg
+  home: true
+  venue: Elemu Field, 721 Festac
+  score: "5-0"
+  lineup: [Amaechi, GD, Chris, Great, Ola, Buchi, Aboy, Joseph, Divine]
+  subs: [Ebuka, Chibuzor, Diamond, ID, Praise, Alakhumen, Adeleke, Francis, Khalifa, Wale]
+
 - date: 2026-12-06
   kickoff: "14:00"
   opponent: CBN FC
