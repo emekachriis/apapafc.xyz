@@ -14,8 +14,13 @@
 #  type:      optional label, defaults to "Friendly"
 #  crest:     optional, the other team's badge, e.g. images/opponents/somebody.jpg
 #  squad:     optional matchday squad, by group, e.g.  GK: [Ebuka]  DEF: [Praise, Chris]
-#  lineup:    optional starting XI in order, with captain:, subs: [...] and lineup_note: (a caption).
-#             Once a lineup is set it replaces the squad list on the site.
+#  lineup:    optional starting XI in order, with captain: and subs: [...].
+#             Once a lineup is set, the site shows Team News in place of the squad list:
+#             changes from the last line-up, the XI by position, captain and bench.
+#  lineup_note: optional team news highlights, one per line, e.g.
+#               🧤 Ebuka in goal
+#               🪄 Buchi pulling the strings
+#  team_news_title: optional headline; left out, the site writes one ("Four changes from the ... win").
 #
 #  To link a match report, give the news post  match: "YYYY-MM-DD"
 #  (the same date as the fixture). See README.

@@ -1,0 +1,66 @@
+{%- comment -%}
+  Team news card for a fixture with a lineup. Pass f=fixture.
+  Works out changes from the previous fixture that has a lineup, and groups the XI
+  by position using _data/squad.yml (or the fixture's own squad: list for anyone not in it).
+{%- endcomment -%}
+{%- assign tn = include.f -%}
+{%- assign tn_num = tn.date | date: "%Y%m%d" | plus: 0 -%}
+{%- assign tn_prev = nil -%}
+{%- for x in site.data.fixtures -%}
+  {%- assign x_num = x.date | date: "%Y%m%d" | plus: 0 -%}
+  {%- if x.lineup and x_num < tn_num -%}{%- assign tn_prev = x -%}{%- endif -%}
+{%- endfor -%}
+{%- assign tn_in = "" | split: "" -%}{%- assign tn_out = "" | split: "" -%}
+{%- if tn_prev -%}
+  {%- for n in tn.lineup -%}{%- unless tn_prev.lineup contains n -%}{%- assign tn_in = tn_in | push: n -%}{%- endunless -%}{%- endfor -%}
+  {%- for n in tn_prev.lineup -%}{%- unless tn.lineup contains n -%}{%- assign tn_out = tn_out | push: n -%}{%- endunless -%}{%- endfor -%}
+{%- endif -%}
+{%- assign tn_words = "No,One,Two,Three,Four,Five,Six,Seven,Eight,Nine,Ten,Eleven" | split: "," -%}
+{%- capture tn_title -%}
+  {%- if tn.team_news_title -%}{{ tn.team_news_title }}
+  {%- elsif tn_prev -%}
+    {%- assign ps = tn_prev.score | split: "-" -%}{%- assign pgf = ps[0] | plus: 0 -%}{%- assign pga = ps[1] | plus: 0 -%}
+    {%- if pgf > pga -%}{%- assign pres = "win" -%}{%- elsif pgf < pga -%}{%- assign pres = "defeat" -%}{%- else -%}{%- assign pres = "draw" -%}{%- endif -%}
+    {%- if tn_in.size == 0 -%}Unchanged from the {{ tn_prev.opponent }} {{ pres }}
+    {%- else -%}{{ tn_words[tn_in.size] | default: tn_in.size }} change{% if tn_in.size > 1 %}s{% endif %} from the {{ tn_prev.opponent }} {{ pres }}{%- endif -%}
+  {%- else -%}The Kings XI vs {{ tn.opponent }}{%- endif -%}
+{%- endcapture -%}
+<section class="team-news">
+  <p class="label label--tape">Team news</p>
+  <h3 class="team-news__title">{{ tn_title | strip }}</h3>
+
+  {%- if tn.lineup_note -%}
+  {%- assign tn_lines = tn.lineup_note | strip | newline_to_br | split: "<br />" -%}
+  <ul class="team-news__highlights">
+    {%- for l in tn_lines -%}{%- assign ls = l | strip -%}{%- if ls != "" -%}<li>{{ ls }}</li>{%- endif -%}{%- endfor -%}
+  </ul>
+  {%- endif -%}
+
+  {%- if tn_in.size > 0 -%}
+  <div class="team-news__swap">
+    <div class="is-in"><h4>▲ In</h4><ul>{%- for n in tn_in -%}<li>{{ n }}</li>{%- endfor -%}</ul></div>
+    <div class="is-out"><h4>▼ Out</h4><ul>{%- for n in tn_out -%}<li>{{ n }}</li>{%- endfor -%}</ul></div>
+  </div>
+  {%- endif -%}
+
+  <dl class="team-news__xi">
+    {%- assign tn_placed = "" | split: "" -%}
+    {%- for g in site.data.squad.groups -%}
+      {%- assign tn_row = "" | split: "" -%}
+      {%- for n in tn.lineup -%}
+        {%- assign sp = site.data.squad.players | where: "name", n | first -%}
+        {%- assign ng = nil -%}
+        {%- if sp -%}{%- assign ng = sp.position_group -%}{%- elsif tn.squad and tn.squad[g.code] contains n -%}{%- assign ng = g.code -%}{%- endif -%}
+        {%- if ng == g.code -%}
+          {%- if n == tn.captain -%}{%- assign label = n | append: " (C)" -%}{%- else -%}{%- assign label = n -%}{%- endif -%}
+          {%- assign tn_row = tn_row | push: label -%}{%- assign tn_placed = tn_placed | push: n -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if tn_row.size > 0 -%}<div><dt>{{ g.code }}</dt><dd>{{ tn_row | join: " · " }}</dd></div>{%- endif -%}
+    {%- endfor -%}
+    {%- assign tn_rest = "" | split: "" -%}
+    {%- for n in tn.lineup -%}{%- unless tn_placed contains n -%}{%- assign tn_rest = tn_rest | push: n -%}{%- endunless -%}{%- endfor -%}
+    {%- if tn_rest.size > 0 -%}<div><dt>XI</dt><dd>{{ tn_rest | join: " · " }}</dd></div>{%- endif -%}
+    {%- if tn.subs -%}<div class="is-subs"><dt>Subs</dt><dd>{{ tn.subs | join: ", " }}</dd></div>{%- endif -%}
+  </dl>
+</section>
