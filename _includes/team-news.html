@@ -1,6 +1,6 @@
 {%- comment -%}
   Team news card for a fixture with a lineup. Pass f=fixture.
-  Works out changes from the previous fixture that has a lineup, and groups the XI
+  Works out the number of changes from the previous fixture that has a lineup (for the headline), and groups the XI
   by position using _data/squad.yml (or the fixture's own squad: list for anyone not in it).
 {%- endcomment -%}
 {%- assign tn = include.f -%}
@@ -36,12 +36,6 @@
   </ul>
   {%- endif -%}
 
-  {%- if tn_in.size > 0 -%}
-  <div class="team-news__swap">
-    <div class="is-in"><h4>▲ In</h4><ul>{%- for n in tn_in -%}<li>{{ n }}</li>{%- endfor -%}</ul></div>
-    <div class="is-out"><h4>▼ Out</h4><ul>{%- for n in tn_out -%}<li>{{ n }}</li>{%- endfor -%}</ul></div>
-  </div>
-  {%- endif -%}
 
   <dl class="team-news__xi">
     {%- assign tn_placed = "" | split: "" -%}
