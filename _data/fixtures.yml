@@ -108,6 +108,18 @@
   captain: Chris
   subs: [Bobo, Diamond, Alakhumen, Praise, Ola, Great, David, Wale]
 
+- date: 2026-12-06
+  kickoff: "14:00"
+  opponent: CBN FC
+  crest: images/opponents/cbn-fc.jpg
+  home: false
+  venue: CBN, Estate 1
+  squad:
+    GK: [Amaechi]
+    DEF: [Chris, Alakhumen, ID, Diamond, Samuel]
+    MID: [Pascal, Great, Buchi, Ola]
+    FWD: [Francis, Wale, Wisdom, Aboy, Joseph, David]
+
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
 #   kickoff: "16:00"
