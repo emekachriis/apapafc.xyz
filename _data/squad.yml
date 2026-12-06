@@ -86,6 +86,12 @@ players:
     position: Centre Back
     position_group: DEF
 
+  - number: 7
+    name: Francis
+    position: Right Back
+    position_group: DEF
+    photo: images/players/francis.jpg
+
   # ── Midfielders ──
   - number: 6
     name: Ola
@@ -124,12 +130,6 @@ players:
     photo: images/players/buchi.jpg
 
   # ── Forwards ──
-  - number: 7
-    name: Francis
-    position: Right Winger
-    position_group: FWD
-    photo: images/players/francis.jpg
-
   - number: 8
     name: Divine
     position: Striker / Attacking Mid
