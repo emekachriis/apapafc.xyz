@@ -13,8 +13,6 @@ The Kings are back in action against CBN FC.
 
 {% assign cbn = site.data.fixtures | where: "opponent", "CBN FC" | first %}{% include matchday-squad.html f=cbn open=true %}
 
-![Apapa Kings squad list for CBN FC](/images/photos/cbn-fc-squad-list.jpg)
-
 Follow [@{{ site.data.club.tiktok }}](https://www.tiktok.com/@{{ site.data.club.tiktok }}) for match-day updates.
 
 Kings Never Settle.
