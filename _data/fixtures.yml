@@ -123,7 +123,7 @@
   subs: [Ebuka, Chibuzor, Diamond, ID, Praise, Alakhumen, Adeleke, Francis, Wale]
 
 - date: 2026-12-06
-  kickoff: "14:00"
+  kickoff: "15:00"
   opponent: CBN FC
   crest: images/opponents/cbn-fc.jpg
   home: false
@@ -133,6 +133,15 @@
     DEF: [Chris, Alakhumen, ID, Diamond, Samuel, Chibuzor]
     MID: [Pascal, Great, Buchi, Ola, Adeleke]
     FWD: [Francis, Wale, Wisdom, Aboy, Joseph, David]
+  lineup: [Amaechi, ID, Chibuzor, Chris, Francis, Ola, Buchi, Adeleke, Aboy, David, Joseph]
+  captain: Chris
+  subs: [Diamond, Alakhumen, Wisdom, Samuel, Great, Wale, Pascal]
+  lineup_note: |
+    🧤 Amaechi keeps his place in goal
+    🛡️ Chibuzor starts alongside skipper Chris
+    🪄 Buchi and Adeleke in midfield
+    🔙 Wisdom and Wale on the bench
+    ✊ Set and ready for CBN!
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
