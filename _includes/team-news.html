@@ -56,5 +56,6 @@
     {%- for n in tn.lineup -%}{%- unless tn_placed contains n -%}{%- assign tn_rest = tn_rest | push: n -%}{%- endunless -%}{%- endfor -%}
     {%- if tn_rest.size > 0 -%}<div><dt>XI</dt><dd>{{ tn_rest | join: " · " }}</dd></div>{%- endif -%}
     {%- if tn.subs -%}<div class="is-subs"><dt>Subs</dt><dd>{{ tn.subs | join: ", " }}</dd></div>{%- endif -%}
+    {%- if tn.substitutions -%}<div class="is-subs is-changes"><dt>Changes</dt><dd><ul>{%- for c in tn.substitutions -%}<li>🔁 {{ c }}</li>{%- endfor -%}</ul></dd></div>{%- endif -%}
   </dl>
 </section>
