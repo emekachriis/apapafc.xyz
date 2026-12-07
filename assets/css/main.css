@@ -405,6 +405,8 @@ body.menu-open { overflow: hidden; }
 .team-news__xi > div { display: grid; grid-template-columns: 3.4rem 1fr; gap: 8px; align-items: baseline; border-bottom: 2px solid var(--line); padding-bottom: 6px; }
 .team-news__xi dt { font: 800 .7rem var(--font-body); font-stretch: 75%; letter-spacing: .14em; text-transform: uppercase; color: var(--orange-ink); }
 .team-news__xi dd { margin: 0; font-family: var(--font-display); text-transform: uppercase; font-size: 1.15rem; line-height: 1.25; }
+.team-news__xi .is-changes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
+.team-news__xi .is-changes dd { color: var(--ink); }
 .team-news__xi .is-subs dd { font-family: var(--font-body); text-transform: none; font-size: .95rem; font-weight: 600; color: var(--muted); }
 .prose .team-news ul, .prose .team-news li + li { padding-left: 0; margin-top: 0; }
 .prose .team-news > * + *, .prose .team-news__xi > * + * { margin-top: 0; }

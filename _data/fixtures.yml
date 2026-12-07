@@ -20,6 +20,7 @@
 #  lineup_note: optional team news highlights, one per line, e.g.
 #               🧤 Ebuka in goal
 #               🪄 Buchi pulling the strings
+#  substitutions: optional, after the match, e.g. [Diamond for Francis, Wale for Aboy]
 #  team_news_title: optional headline; left out, the site writes one ("Four changes from the ... win").
 #
 #  To link a match report, give the news post  match: "YYYY-MM-DD"
@@ -134,15 +135,15 @@
     DEF: [Chris, Alakhumen, ID, Diamond, Samuel, Chibuzor]
     MID: [Pascal, Great, Buchi, Ola, Adeleke]
     FWD: [Francis, Wale, Wisdom, Aboy, Joseph, David]
-  lineup: [Amaechi, ID, Chibuzor, Chris, Francis, Ola, Buchi, Adeleke, Aboy, David, Joseph]
+  lineup: [Amaechi, ID, Chris, Samuel, Francis, Great, Ola, Buchi, Wisdom, Aboy, Joseph]
   captain: Chris
-  subs: [Diamond, Alakhumen, Wisdom, Samuel, Great, Wale, Pascal]
+  subs: [Diamond, Chibuzor, David, Wale, Pascal]
+  substitutions: [Diamond for Francis, Wale for Aboy, Pascal for Great, Chibuzor for Samuel, David for Joseph]
   lineup_note: |
-    🧤 Amaechi keeps his place in goal
-    🛡️ Chibuzor starts alongside skipper Chris
-    🪄 Buchi and Adeleke in midfield
-    🔙 Wisdom and Wale on the bench
-    ✊ Set and ready for CBN!
+    🧤 Amaechi in goal
+    🛡️ Samuel partners skipper Chris at the back
+    🪄 Great, Ola and Buchi in midfield
+    ⚡️ Wisdom leads the line
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
