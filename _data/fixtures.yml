@@ -145,6 +145,12 @@
     🪄 Great, Ola and Buchi in midfield
     ⚡️ Wisdom leads the line
 
+- date: 2026-12-20
+  kickoff: "14:00"
+  opponent: Isolo Mainland
+  home: false
+  venue: Isolo Pitch
+
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
 #   kickoff: "16:00"
