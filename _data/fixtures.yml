@@ -150,6 +150,11 @@
   opponent: Isolo Mainland
   home: false
   venue: Isolo Pitch
+  squad:
+    GK: [Ebuka, Bobo]
+    DEF: [Francis, Alakhumen, Diamond, Praise, Samuel, ID, "Fortune (trialist)"]
+    MID: [Ola, Great, Pascal, Adeleke, Charles]
+    FWD: [Divine, Wisdom, Joseph, David, Aboy, Goodness]
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
