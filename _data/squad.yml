@@ -92,6 +92,11 @@ players:
     position_group: DEF
     photo: images/players/francis.jpg
 
+  - number: 27
+    name: ID
+    position: Defender
+    position_group: DEF
+
   # ── Midfielders ──
   - number: 6
     name: Ola
