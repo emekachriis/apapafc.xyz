@@ -22,6 +22,8 @@
 #               🪄 Buchi pulling the strings
 #  lineup_lines: optional, the XI by line as the coach picked it, e.g. DEF: [ID, Samuel, Great, Francis].
 #             Left out, the site groups the XI by squad-page positions.
+#  goals:     optional, Kings scorers, e.g. ["Aboy 5'", "Great 80' (P)"]; opp_goals: the other side's.
+#             Used by the match report and tools/full_time_graphic.py.
 #  substitutions: optional, after the match, e.g. [Diamond for Francis, Wale for Aboy]
 #  team_news_title: optional headline; left out, the site writes one ("Four changes from the ... win").
 #
@@ -149,9 +151,12 @@
 
 - date: 2026-12-20
   kickoff: "14:00"
-  opponent: Isolo Mainland
+  opponent: Lagos Mainland
   home: false
   venue: Isolo Pitch
+  score: "3-3"
+  goals: ["Aboy 5'", "Divine 15'", "Aboy 90+3'"]
+  opp_goals: ["Odomodu 21' (P)", "Odomodu 35'", "Samuel 90+4'"]
   squad:
     GK: [Ebuka, Bobo]
     DEF: [Francis, Alakhumen, Diamond, Praise, Samuel, ID, "Fortune (trialist)"]
@@ -169,7 +174,7 @@
     🛡️ Great drops into a back four with ID, Samuel and Francis
     🪄 Wisdom joins Charles and Adeleke in midfield
     ⚡️ Divine, David and Joseph lead the attack
-    ✊ Ready for Isolo Mainland!
+    ✊ Ready for Lagos Mainland!
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
