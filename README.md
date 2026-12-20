@@ -70,6 +70,15 @@ placeholder with their name and number.
 
 Match photos: `python3 tools/optimise_photos.py photo images/match9.jpg` → `images/photos/`.
 
+### Make a full-time graphic
+Add the score, `goals:` and `opp_goals:` to the fixture in `_data/fixtures.yml`, then:
+
+```bash
+python3 tools/full_time_graphic.py 2026-12-20 full-time.png
+```
+
+It makes a 1080×1350 image (crests, score, scorers, date and venue) ready for Instagram, WhatsApp and TikTok.
+
 ## Preview on your own computer (optional)
 
 ```bash
