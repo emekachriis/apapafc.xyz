@@ -20,6 +20,8 @@
 #  lineup_note: optional team news highlights, one per line, e.g.
 #               🧤 Ebuka in goal
 #               🪄 Buchi pulling the strings
+#  lineup_lines: optional, the XI by line as the coach picked it, e.g. DEF: [ID, Samuel, Great, Francis].
+#             Left out, the site groups the XI by squad-page positions.
 #  substitutions: optional, after the match, e.g. [Diamond for Francis, Wale for Aboy]
 #  team_news_title: optional headline; left out, the site writes one ("Four changes from the ... win").
 #
@@ -155,6 +157,19 @@
     DEF: [Francis, Alakhumen, Diamond, Praise, Samuel, ID, "Fortune (trialist)"]
     MID: [Ola, Great, Pascal, Adeleke, Charles]
     FWD: [Divine, Wisdom, Joseph, David, Aboy, Goodness]
+  lineup: [Ebuka, ID, Samuel, Great, Francis, Charles, Adeleke, Wisdom, Divine, David, Joseph]
+  lineup_lines:
+    GK: [Ebuka]
+    DEF: [ID, Samuel, Great, Francis]
+    MID: [Charles, Adeleke, Wisdom]
+    FWD: [Divine, David, Joseph]
+  subs: [Bobo, Alakhumen, Diamond, Praise, "Fortune (trialist)", Ola, Pascal, Aboy, Goodness]
+  lineup_note: |
+    🧤 Ebuka in goal
+    🛡️ Great drops into a back four with ID, Samuel and Francis
+    🪄 Wisdom joins Charles and Adeleke in midfield
+    ⚡️ Divine, David and Joseph lead the attack
+    ✊ Ready for Isolo Mainland!
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06

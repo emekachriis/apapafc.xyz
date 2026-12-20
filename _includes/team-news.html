@@ -41,6 +41,12 @@
     {%- assign tn_placed = "" | split: "" -%}
     {%- for g in site.data.squad.groups -%}
       {%- assign tn_row = "" | split: "" -%}
+      {%- if tn.lineup_lines -%}
+        {%- for n in tn.lineup_lines[g.code] -%}
+          {%- if n == tn.captain -%}{%- assign label = n | append: " (C)" -%}{%- else -%}{%- assign label = n -%}{%- endif -%}
+          {%- assign tn_row = tn_row | push: label -%}{%- assign tn_placed = tn_placed | push: n -%}
+        {%- endfor -%}
+      {%- else -%}
       {%- for n in tn.lineup -%}
         {%- assign sp = site.data.squad.players | where: "name", n | first -%}
         {%- assign ng = nil -%}
@@ -50,6 +56,7 @@
           {%- assign tn_row = tn_row | push: label -%}{%- assign tn_placed = tn_placed | push: n -%}
         {%- endif -%}
       {%- endfor -%}
+      {%- endif -%}
       {%- if tn_row.size > 0 -%}<div><dt>{{ g.code }}</dt><dd>{{ tn_row | join: " · " }}</dd></div>{%- endif -%}
     {%- endfor -%}
     {%- assign tn_rest = "" | split: "" -%}
