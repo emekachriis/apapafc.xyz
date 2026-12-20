@@ -151,9 +151,10 @@
 
 - date: 2026-12-20
   kickoff: "14:00"
-  opponent: Lagos Mainland
+  opponent: Lagos Mainland District
+  crest: images/opponents/lagos-mainland-district.jpg
   home: false
-  venue: Isolo Pitch
+  venue: Megbon Primary School, Isolo
   score: "3-3"
   goals: ["Aboy 5'", "Divine 15'", "Aboy 90+3'"]
   opp_goals: ["Odomodu 21' (P)", "Odomodu 35'", "Samuel 90+4'"]
@@ -163,6 +164,7 @@
     MID: [Ola, Great, Pascal, Adeleke, Charles]
     FWD: [Divine, Wisdom, Joseph, David, Aboy, Goodness]
   lineup: [Ebuka, ID, Samuel, Great, Francis, Charles, Adeleke, Wisdom, Divine, David, Joseph]
+  captain: Wisdom
   lineup_lines:
     GK: [Ebuka]
     DEF: [ID, Samuel, Great, Francis]
@@ -172,9 +174,9 @@
   lineup_note: |
     🧤 Ebuka in goal
     🛡️ Great drops into a back four with ID, Samuel and Francis
-    🪄 Wisdom joins Charles and Adeleke in midfield
+    🪄 Skipper Wisdom joins Charles and Adeleke in midfield
     ⚡️ Divine, David and Joseph lead the attack
-    ✊ Ready for Lagos Mainland!
+    ✊ Ready for Lagos Mainland District!
 
 # ── Example of an upcoming match (remove the # signs to use it) ──
 # - date: 2026-12-06
